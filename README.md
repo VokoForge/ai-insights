@@ -13,6 +13,11 @@
 | [Day 08](./posts/day-08-agent-papers.md) | 6 篇必读 Agent 论文 | 2026 H1 精选 |
 | [Day 09](./posts/day-09-frameworks-review.md) | 8 个 Agent 框架工程实践横评 | 5 维雷达对比 |
 | [Day 10](./posts/day-10-weekly-trending.md) | 2026.05.24 周更热门 AI 工具榜 | Top 20 + 详细点评 |
+| [Day 11](./posts/day-11-build-mcp-server.md) | 自建一个 MCP server | 200 行 Python 实战 |
+| [Day 12](./posts/day-12-style-dna-distillation.md) | 写作 DNA 蒸馏 | 6 个项目殊途同归的模式 |
+| [Day 13](./posts/day-13-frameworks-deep-review.md) | 通用 agent 框架 6 选 1 | 5 维工程轴深评 |
+| [Day 14](./posts/day-14-agents-landscape-h1.md) | 2026 H1 现状图 | 5 场景 16 个项目 |
+| [Day 15](./posts/day-15-weekly-trending-0531.md) | 2026.05.31 周更热门 AI 仓库 | Top 20 + 详细点评 |
 
 ## 🎯 我们的差异化
 
