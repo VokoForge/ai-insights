@@ -6,18 +6,18 @@
 
 ## 📚 目录 · Index
 
-| Day | 主题 Topic | 一句话 One-liner |
-|-----|-----------|------------------|
-| [Day 06](./posts/day-06-skills-ecosystem.md) | Skills 生态 6 个值得 star 的项目 | 2026 H1 Skills 复盘 |
-| [Day 07](./posts/day-07-mcp-production.md) | MCP 协议生态 5 个生产案例 | 从 demo 到每天 100k 调用 |
-| [Day 08](./posts/day-08-agent-papers.md) | 6 篇必读 Agent 论文 | 2026 H1 精选 |
-| [Day 09](./posts/day-09-frameworks-review.md) | 8 个 Agent 框架工程实践横评 | 5 维雷达对比 |
-| [Day 10](./posts/day-10-weekly-trending.md) | 2026.05.24 周更热门 AI 工具榜 | Top 20 + 详细点评 |
-| [Day 11](./posts/day-11-build-mcp-server.md) | 自建一个 MCP server | 200 行 Python 实战 |
-| [Day 12](./posts/day-12-style-dna-distillation.md) | 写作 DNA 蒸馏 | 6 个项目殊途同归的模式 |
-| [Day 13](./posts/day-13-frameworks-deep-review.md) | 通用 agent 框架 6 选 1 | 5 维工程轴深评 |
-| [Day 14](./posts/day-14-agents-landscape-h1.md) | 2026 H1 现状图 | 5 场景 16 个项目 |
-| [Day 15](./posts/day-15-weekly-trending-0531.md) | 2026.05.31 周更热门 AI 仓库 | Top 20 + 详细点评 |
+| Day | 主题 Topic | EN | 中文 |
+|-----|-----------|-----|------|
+| [Day 06](./posts/day-06-skills-ecosystem.en.md) / [中文](./posts/day-06-skills-ecosystem.zh.md) | Skills 生态 6 个值得 star 的项目 | [EN](./posts/day-06-skills-ecosystem.en.md) | [中文](./posts/day-06-skills-ecosystem.zh.md) |
+| [Day 07](./posts/day-07-mcp-production.en.md) / [中文](./posts/day-07-mcp-production.zh.md) | MCP 协议生态 5 个生产案例 | [EN](./posts/day-07-mcp-production.en.md) | [中文](./posts/day-07-mcp-production.zh.md) |
+| [Day 08](./posts/day-08-agent-papers.en.md) / [中文](./posts/day-08-agent-papers.zh.md) | 6 篇必读 Agent 论文 | [EN](./posts/day-08-agent-papers.en.md) | [中文](./posts/day-08-agent-papers.zh.md) |
+| [Day 09](./posts/day-09-frameworks-review.en.md) / [中文](./posts/day-09-frameworks-review.zh.md) | 8 个 Agent 框架工程实践横评 | [EN](./posts/day-09-frameworks-review.en.md) | [中文](./posts/day-09-frameworks-review.zh.md) |
+| [Day 10](./posts/day-10-weekly-trending.en.md) / [中文](./posts/day-10-weekly-trending.zh.md) | 2026.05.24 周更热门 AI 工具榜 | [EN](./posts/day-10-weekly-trending.en.md) | [中文](./posts/day-10-weekly-trending.zh.md) |
+| [Day 11](./posts/day-11-build-mcp-server.en.md) / [中文](./posts/day-11-build-mcp-server.zh.md) | 自建一个 MCP server | [EN](./posts/day-11-build-mcp-server.en.md) | [中文](./posts/day-11-build-mcp-server.zh.md) |
+| [Day 12](./posts/day-12-style-dna-distillation.en.md) / [中文](./posts/day-12-style-dna-distillation.zh.md) | 写作 DNA 蒸馏 | [EN](./posts/day-12-style-dna-distillation.en.md) | [中文](./posts/day-12-style-dna-distillation.zh.md) |
+| [Day 13](./posts/day-13-frameworks-deep-review.en.md) / [中文](./posts/day-13-frameworks-deep-review.zh.md) | 通用 agent 框架 6 选 1 | [EN](./posts/day-13-frameworks-deep-review.en.md) | [中文](./posts/day-13-frameworks-deep-review.zh.md) |
+| [Day 14](./posts/day-14-agents-landscape-h1.en.md) / [中文](./posts/day-14-agents-landscape-h1.zh.md) | 2026 H1 现状图 | [EN](./posts/day-14-agents-landscape-h1.en.md) | [中文](./posts/day-14-agents-landscape-h1.zh.md) |
+| [Day 15](./posts/day-15-weekly-trending-0531.en.md) / [中文](./posts/day-15-weekly-trending-0531.zh.md) | 2026.05.31 周更热门 AI 仓库 | [EN](./posts/day-15-weekly-trending-0531.en.md) | [中文](./posts/day-15-weekly-trending-0531.zh.md) |
 
 ## 🎯 我们的差异化
 
