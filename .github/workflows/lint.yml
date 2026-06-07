@@ -11,7 +11,6 @@ on:
 
 jobs:
   compliance:
-    name: 7-Checklist Compliance
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,7 +19,7 @@ jobs:
           chmod +x scripts/review.sh
           for f in posts/*.md; do
             echo "=== Reviewing $f ==="
-            ./scripts/review.sh --quick "$f" || exit 1
+            ./scripts/review.sh --quick "$f"
           done
       - name: Validate SVG assets
         run: |
@@ -38,4 +37,9 @@ for f in os.listdir('assets'):
 "
       - name: Check for secrets
         run: |
-          ! grep -rE "sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|github_pat_" posts/ assets/ scripts/ || (echo "❌ Secrets detected" && exit 1)
+          if grep -rE "sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|github_pat_" posts/ assets/ scripts/ 2>/dev/null; then
+            echo "FAIL: Secrets detected"
+            exit 1
+          else
+            echo "OK: no secrets"
+          fi
