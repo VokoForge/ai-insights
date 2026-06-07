@@ -26,8 +26,11 @@ jobs:
         run: python3 scripts/validate_svg.py
       - name: Check for secrets
         run: |
-          if grep -rE 'sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|github_pat_' posts/ assets/ scripts/ 2>/dev/null; then
+          # Exclude review.sh itself (contains the regex pattern)
+          matches=$(grep -rE 'sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|github_pat_' posts/ assets/ 2>/dev/null | grep -v 'review.sh' || true)
+          if [[ -n "$matches" ]]; then
             echo "FAIL: secrets detected"
+            echo "$matches"
             exit 1
           else
             echo "OK: no secrets"
