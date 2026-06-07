@@ -13,32 +13,21 @@ jobs:
   compliance:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
       - name: Run 7-checklist review
         run: |
           chmod +x scripts/review.sh
           for f in posts/*.md; do
             echo "=== Reviewing $f ==="
-            ./scripts/review.sh --quick "$f"
+            ./scripts/review.sh --quick "$f" || exit 1
           done
       - name: Validate SVG assets
-        run: |
-          python3 -c "
-import xml.etree.ElementTree as ET
-import os
-for f in os.listdir('assets'):
-    if f.endswith('.svg'):
-        try:
-            ET.parse(f'assets/{f}')
-            print(f'OK {f}')
-        except Exception as e:
-            print(f'FAIL {f}: {e}')
-            exit(1)
-"
+        run: python3 scripts/validate_svg.py
       - name: Check for secrets
         run: |
-          if grep -rE "sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|github_pat_" posts/ assets/ scripts/ 2>/dev/null; then
-            echo "FAIL: Secrets detected"
+          if grep -rE 'sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|github_pat_' posts/ assets/ scripts/ 2>/dev/null; then
+            echo "FAIL: secrets detected"
             exit 1
           else
             echo "OK: no secrets"
