@@ -1,0 +1,31 @@
+name: weekly-trending
+
+on:
+  schedule:
+    - cron: '0 0 * * 1'  # Every Monday 00:00 UTC
+  workflow_dispatch:  # Manual trigger
+
+jobs:
+  update-trending:
+    name: Update Weekly Trending
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch GitHub Trending via gh CLI
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api search/repositories?q=topic:ai-agents+created:>$(date -d '7 days ago' --iso-8601) --sort=stars --order=desc --per-page 20 \
+            --jq '.items[] | {name: .full_name, stars: .stargazers_count, desc: .description, url: .html_url}' \
+            > profiles/trending-$(date +%Y-%m-%d).json || echo "[]" > profiles/trending-$(date +%Y-%m-%d).json
+      - name: Commit if changed
+        run: |
+          git config user.name "Rex"
+          git config user.email "rex@voko.forge"
+          git add profiles/
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: weekly trending update $(date +%Y-%m-%d)"
+            git push
+          fi
